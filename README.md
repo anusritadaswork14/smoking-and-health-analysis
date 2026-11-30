@@ -2,7 +2,7 @@
 
 **Student:** Anusrita Das   
 **Tool Used:** Power BI  
-**Organization** Sapphire IQ 
+**Organization:** Sapphire IQ 
 
 **Domain:** Healthcare Analytics 
 
